@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yassine Sghaier — Unity Game Developer</title>
+<meta name="description" content="Portfolio of Yassine Sghaier, Unity game developer and game designer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Space+Mono:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="backdrop" aria-hidden="true"></div>
+
+<div class="page">
+
+  <!-- ============ PROFILE HEADER ============ -->
+  <header class="profile">
+    <h1 class="profile__name">YASSINE<br>SGHAIER</h1>
+
+    <!-- Put profile.jpg in the same folder as index.html -->
+    <div class="profile__photo">
+      <img src="profile.jpg" alt="Yassine Sghaier" class="profile__photo-img">
+    </div>
+
+    <div class="social-row">
+      <a href="mailto:yassinesghaier15@gmail.com" class="social-icon" aria-label="Email" title="Email">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M3 5h18v14H3V5Z" stroke="currentColor" stroke-width="1.6"/><path d="m3 6 9 7 9-7" stroke="currentColor" stroke-width="1.6"/></svg>
+      </a>
+      <!-- TODO: confirm this is your live GitHub URL -->
+      <a href="https://github.com/FoxPixelDev" target="_blank" rel="noopener" class="social-icon" aria-label="GitHub" title="GitHub">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.68-.1-.26-.45-1.28.1-2.66 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.9-1.3 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.66.64.7 1.03 1.6 1.03 2.68 0 3.85-2.35 4.7-4.58 4.94.36.32.68.94.68 1.9v2.8c0 .27.18.58.69.48A10 10 0 0 0 12 2Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>
+      </a>
+      <a href="https://www.linkedin.com/in/yassine-sghaier/" target="_blank" rel="noopener" class="social-icon" aria-label="LinkedIn" title="LinkedIn">
+        <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M7.5 10.5v6M7.5 7.75v.01M11.5 16.5v-3.5c0-1.1.7-2 2-2s2 .9 2 2v3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </a>
+      <a href="https://www.youtube.com/@FoxPixel_Dev" target="_blank" rel="noopener" class="social-icon" aria-label="YouTube" title="YouTube — FoxPixel_Dev">
+        <svg viewBox="0 0 24 24" fill="none"><rect x="2.5" y="6" width="19" height="12" rx="3" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 9.5v5l4.5-2.5-4.5-2.5Z" fill="currentColor"/></svg>
+      </a>
+    </div>
+
+    <hr class="divider">
+
+    <p class="profile__bio">
+      Hi there, thanks for stopping by! I'm Yassine, a Unity developer who graduated from ISAMM with a
+      focus on gameplay systems and interactive design. I build small systems-driven prototypes and share
+      what I learn on YouTube as <a href="https://www.youtube.com/@FoxPixel_Dev" target="_blank" rel="noopener">FoxPixel_Dev</a>.
+    </p>
+
+    <div class="badge-row">
+      <span class="badge badge--status"><span class="badge__dot"></span>Open to entry-level Game Developer, Designer &amp; QA Tester roles</span>
+    </div>
+  </header>
+
+  <!-- ============ TAB NAV ============ -->
+  <nav class="tab-nav" aria-label="Portfolio sections">
+    <button class="tab-btn is-active" data-tab="projects" aria-selected="true">Projects</button>
+    <button class="tab-btn" data-tab="experience" aria-selected="false">Experience</button>
+    <button class="tab-btn" data-tab="skills" aria-selected="false">Skills</button>
+    <button class="tab-btn" data-tab="education" aria-selected="false">Education</button>
+  </nav>
+
+  <!-- ============ TAB CONTENT ============ -->
+  <main class="tab-content">
+
+    <!-- ---------- PROJECTS ---------- -->
+    <section class="tab-pane is-active" id="tab-projects">
+      <p class="tab-pane__intro">Browse through a selection of my projects with the icons below!</p>
+
+      <div class="icon-row" id="projectIcons" role="tablist" aria-label="Project selector">
+        <button class="icon-btn is-active" data-project="last-tree" role="tab" aria-selected="true" aria-controls="panel-last-tree" title="The Last Tree">
+          <span>🌳</span>
+        </button>
+        <button class="icon-btn" data-project="ecosystem" role="tab" aria-selected="false" aria-controls="panel-ecosystem" title="Ecosystem AI Sim">
+          <span>🧭</span>
+        </button>
+        <button class="icon-btn" data-project="city-sim" role="tab" aria-selected="false" aria-controls="panel-city-sim" title="Sustainable City">
+          <span>🏙</span>
+        </button>
+        <button class="icon-btn" data-project="battle-of-frequency" role="tab" aria-selected="false" aria-controls="panel-battle-of-frequency" title="Battle of the Frequency">
+          <span>🔫</span>
+        </button>
+        <!-- To add a project: duplicate a .icon-btn above and a .detail-panel below, matching data-project / id -->
+      </div>
+
+      <div class="project-detail" id="projectDetail">
+
+        <article class="detail-panel is-active" id="panel-last-tree" role="tabpanel">
+
+          <video class="detail-panel__video" controls preload="metadata">
+            <source src="lifeonland.mp4" type="video/mp4">
+            Your browser doesn't support embedded video. <a href="lifeonland.mp4">Download the clip</a> instead.
+          </video>
+          <h3>Life on Land: The Last Tree</h3>
+          <p class="detail-panel__subtitle">Mobile tower defense prototype · built around UN SDG #15 (Life on Land)</p>
+          <ul>
+            <li>Engineered a card-based tower defense system with 4+ tunable unit stats — attack speed, range, interval, cost — for real strategic depth and replayability.</li>
+            <li>Delivered a fully playable prototype with a complete wave-based progression loop, building spawn, pathfinding, and resource-drop systems from scratch.</li>
+          </ul>
+          <div class="chip-row">
+            <span class="chip">Unity</span><span class="chip">C#</span><span class="chip">Mobile</span><span class="chip">Systems Design</span>
+          </div>
+          <div class="link-row">
+            <a href="https://github.com/FoxPixelDev/thelasttreeprototype" class="btn btn--ghost" target="_blank" rel="noopener">Source code →</a>
+          </div>
+        </article>
+
+        <article class="detail-panel" id="panel-ecosystem" role="tabpanel" hidden>
+     
+          <!-- Put ecosystem.mp4 in the same folder as index.html, or edit the src below -->
+          <video class="detail-panel__video" controls preload="metadata">
+            <source src="ecosystem.mp4" type="video/mp4">
+            Your browser doesn't support embedded video. <a href="ecosystem.mp4">Download the clip</a> instead.
+          </video>
+          <h3>Multi-Agent Ecosystem Simulation</h3>
+          <p class="detail-panel__subtitle">AI eco-system project · autonomous agents sharing one environment</p>
+          <ul>
+            <li>Designed 3 distinct AI architectures — Finite State Machine, Utility-Based AI, and Behavior Tree — enabling autonomous, context-aware agent behavior.</li>
+            <li>Improved agent decision accuracy by engineering a custom utility-scoring function that weighed real-time terrain data against manually tuned priorities.</li>
+          </ul>
+          <div class="chip-row">
+            <span class="chip">Unity</span><span class="chip">C#</span><span class="chip">AI</span><span class="chip">Behavior Trees</span><span class="chip">Utility AI</span>
+          </div>
+          <div class="link-row">
+            <a href="https://github.com/FoxPixelDev/AiEcoSystem" class="btn btn--ghost" target="_blank" rel="noopener">Source code →</a>
+          </div>
+        </article>
+
+        <article class="detail-panel" id="panel-city-sim" role="tabpanel" hidden>
+      
+          <!-- Put simcity.mp4 in the same folder as index.html, or edit the src below -->
+          <video class="detail-panel__video" controls preload="metadata">
+            <source src="simcity.mp4" type="video/mp4">
+            Your browser doesn't support embedded video. <a href="simcity.mp4">Download the clip</a> instead.
+          </video>
+          <h3>2.5D Sustainable City Simulation</h3>
+          <p class="detail-panel__subtitle">Unity, C# · clean-energy and sustainability themes in a monthly survival loop</p>
+          <ul>
+            <li>Built a systems-driven city simulation translating clean-energy and sustainability themes into a time-boxed, monthly survival loop.</li>
+            <li>Strengthened core gameplay feedback loops with a resource-balancing system linking citizen satisfaction directly to win/fail outcomes.</li>
+          </ul>
+          <div class="chip-row">
+            <span class="chip">Unity</span><span class="chip">C#</span><span class="chip">Simulation</span><span class="chip">Systems Design</span>
+          </div>
+          <div class="link-row">
+            <a href="https://github.com/FoxPixelDev/Enough-Energy" class="btn btn--ghost" target="_blank" rel="noopener">Source code →</a>
+          </div>
+        </article>
+
+        <article class="detail-panel" id="panel-battle-of-frequency" role="tabpanel" hidden>
+        
+          <!-- Put battleoffrequency.mp4 in the same folder as index.html, or edit the src below -->
+          <video class="detail-panel__video" controls preload="metadata">
+            <source src="battleoffrequency.mp4" type="video/mp4">
+           
+            Your browser doesn't support embedded video. <a href="battleoffrequency.mp4">Download the clip</a> instead.
+          </video>
+          <h3>Battle of the Frequency (Prototype)</h3>
+          <p class="detail-panel__subtitle">Mobile multiplayer shooter prototype · a frequency-and-music system for calmer competitive play</p>
+          <ul>
+            <li>Engineered four core gameplay systems for a mobile multiplayer shooter — shooting and damage, movement with camera control, reloading, and health tracking — integrating Ateruna Multiplayer to drive real-time online play from an early prototype stage.</li>
+            <li>Designed a signature frequency-and-music system, combining a regenerating frequency meter with a channel button for recovery, to trade the genre's typical stress-heavy pacing for a calmer, music-driven flow.</li>
+          </ul>
+          <div class="chip-row">
+            <span class="chip">Unity</span><span class="chip">C#</span><span class="chip">Multiplayer</span><span class="chip">Ateruna Multiplayer</span><span class="chip">Prototype</span>
+          </div>
+          <div class="link-row">
+            <a href="https://github.com/FoxPixelDev/FrequencyBattle" class="btn btn--ghost" target="_blank" rel="noopener">Source code →</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ---------- EXPERIENCE ---------- -->
+    <section class="tab-pane" id="tab-experience" hidden>
+      <p class="tab-pane__intro">Where I've put these skills to work.</p>
+
+      <div class="entry-card">
+        <div class="entry-card__head">
+          <h3>Game Designer Intern</h3>
+          <span class="entry-card__date">Feb 2026 – May 2026</span>
+        </div>
+        <p class="entry-card__org">TNT Studio LTD — London, UK (Remote)</p>
+        <ul>
+          <li>Designed a full-screen map system for a multiplayer battle royale game using Mirror networking, improving gameplay clarity and player situational awareness.</li>
+          <li>Built a context-sensitive ping wheel system, giving players a fast, intuitive way to communicate location and intent mid-match.</li>
+          <li>Developed an airdrop system for a battle royale game mode, adding a new loot-distribution mechanic that improved match pacing.</li>
+        </ul>
+        <div class="chip-row">
+          <span class="chip">Unity</span><span class="chip">C#</span><span class="chip">Mirror Networking</span><span class="chip">UI/UX</span>
+        </div>
+      </div>
+
+      <div class="entry-card">
+        <div class="entry-card__head">
+          <h3>Content Creator — FoxPixel_Dev</h3>
+          <span class="entry-card__date">Ongoing</span>
+        </div>
+        <p class="entry-card__org">YouTube</p>
+        <ul>
+          <li>Teach Unity and C# fundamentals and game design theory to a self-built audience through tutorials and shorts.</li>
+        </ul>
+        <div class="link-row">
+          <a href="https://www.youtube.com/@FoxPixel_Dev" target="_blank" rel="noopener" class="btn btn--ghost">Watch the channel →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------- SKILLS ---------- -->
+    <section class="tab-pane" id="tab-skills" hidden>
+      <p class="tab-pane__intro">Tools and languages I work with.</p>
+
+      <div class="skill-block">
+        <h3>Programming &amp; Algorithms</h3>
+        <div class="chip-row">
+          <span class="chip">C#</span><span class="chip">C++</span><span class="chip">C</span><span class="chip">Python</span>
+          <span class="chip">JavaScript</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">PHP</span>
+          <span class="chip">React Native</span><span class="chip">SQL</span><span class="chip">MySQL</span>
+          <span class="chip">Data Structures</span><span class="chip">Algorithmic Problem Solving</span>
+        </div>
+      </div>
+      <div class="skill-block">
+        <h3>Engines &amp; Creative Tools</h3>
+        <div class="chip-row">
+          <span class="chip">Unity</span><span class="chip">Photoshop</span><span class="chip">Maya</span>
+          <span class="chip">3ds Max</span><span class="chip">ZBrush</span><span class="chip">Blender</span>
+          <span class="chip">Aseprite</span><span class="chip">After Effects</span><span class="chip">Premiere Pro</span>
+        </div>
+      </div>
+      <div class="skill-block">
+        <h3>Dev Workflow</h3>
+        <div class="chip-row">
+          <span class="chip">Git</span><span class="chip">Linux</span><span class="chip">VS Code</span><span class="chip">Microsoft Office</span>
+        </div>
+      </div>
+      <div class="skill-block">
+        <h3>Languages</h3>
+        <div class="chip-row">
+          <span class="chip chip--accent">Arabic</span><span class="chip chip--accent">French</span><span class="chip chip--accent">English</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------- EDUCATION ---------- -->
+    <section class="tab-pane" id="tab-education" hidden>
+      <p class="tab-pane__intro">My academic path so far.</p>
+
+      <div class="entry-card">
+        <div class="entry-card__head">
+          <h3>Applied Bachelor's Degree in Video Game Development</h3>
+          <span class="entry-card__date">2024 – 2026</span>
+        </div>
+        <p class="entry-card__org">Higher Institute of Multimedia Arts of Manouba (ISAMM) — Co-constructed program</p>
+      </div>
+
+      <div class="entry-card">
+        <div class="entry-card__head">
+          <h3>Computer Science — first year completed</h3>
+          <span class="entry-card__date">2023 – 2024</span>
+        </div>
+        <p class="entry-card__org">Faculty of Sciences of Monastir (FSM)</p>
+      </div>
+
+      <div class="entry-card">
+        <div class="entry-card__head">
+          <h3>Baccalaureate, Computer Science track — Distinction: Good</h3>
+          <span class="entry-card__date">2022 – 2023</span>
+        </div>
+        <p class="entry-card__org">El Amal Secondary School</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="page-footer">
+    <p>Let's build something — <a href="mailto:yassinesghaier15@gmail.com">yassinesghaier15@gmail.com</a></p>
+ 
+  </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
